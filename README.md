@@ -1,36 +1,16 @@
-# 👋 ¡Hola! Soy Pablo
+# ¡Hola! Soy Pablo
 
-## 🧠 Sobre mí
+Desarrollador de software en Sevilla. Trabajo con C#, React e integración de IA en una empresa de robótica.
 
-Soy un desarrollador junior con muchas ganas de seguir aprendiendo y creciendo en el mundo de la programación. Mi camino en la tecnología comenzó con un **Grado Medio en Sistemas Microinformáticos y Redes (SMR)**, donde adquirí una base sólida en hardware, redes y mantenimiento de sistemas.
+## Proyectos
 
-Posteriormente, descubrí mi pasión por el desarrollo de software, lo que me llevó a estudiar un **Grado Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)**. Desde entonces, no he dejado de programar y seguir formándome en distintas tecnologías.
+- **[bluefin](https://github.com/PabloRodriguez23/bluefin)**: finanzas personales con React, TypeScript y Supabase. [Ver demo](https://pablorodriguez23.github.io/bluefin/?demo)
+- **[CF Pesos](https://github.com/PabloRodriguez23/CrossfitTracker)**: app Android para registrar pesos de CrossFit, con Kotlin y Jetpack Compose.
 
-## 🤖 Trabajo actual
+## Tecnologías
 
-Actualmente formo parte del equipo de **IBRobotics**, una empresa de robótica en la que estoy creciendo tanto a nivel técnico como profesional. Trabajar en un entorno innovador me ha permitido desarrollar habilidades reales en proyectos del mundo real, y estoy convencido de que este es solo el comienzo de un gran futuro.
+C#, C, C++, Python, TypeScript, React, Kotlin, PostgreSQL, Docker, ROS 2
 
-## 🚀 Objetivos
+## Contacto
 
-- Seguir mejorando mis habilidades en programación y nuevas tecnologías.
-- Aprender más sobre programacion y videojuegos (Unity).
-- Contribuir a proyectos que me hagan crecer.
-- Convertirme en un desarrollador versátil y completo.
-
-## 💻 Tecnologías y herramientas
-
-- **Lenguajes**: `C++`, `C#`, `Python`, `HTML`, `CSS`
-- **Frameworks**: `ROS2 `, `Android`, `Unity`, `React` (aprendiendo)
-- **Robótica**: `RViz`, `Gazebo`, `Linux Terminal`
-- **Control de versiones**: `Git`, `GitHub`
-- **Otras herramientas**: `VS Code`, `Android Studio`, ``
-
-## 📫 ¿Dónde encontrarme?
-
-- GitHub: [@PabloRodriguez23](https://github.com/PabloRodriguez23)
-- Email: pablo.r.galvez.pr@gmail.com
-
----
-
-> “Aprender a programar no solo me dio un trabajo, me dio una forma de crear.”
-
+[LinkedIn](https://www.linkedin.com/in/pablo-luis-rodr%C3%ADguez-g%C3%A1lvez-288955213/)
